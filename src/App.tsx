@@ -1,7 +1,9 @@
+import Layout from "./layouts";
+
 function App() {
   return (
     <>
-      <h2 className="text-3xl"> Pasumai masala</h2>
+      <Layout />
     </>
   );
 }
